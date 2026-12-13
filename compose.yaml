@@ -21,6 +21,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
+    image: sharmasecureservicesusa/benchstock:latest
     container_name: benchstock-app
     restart: unless-stopped
     ports:

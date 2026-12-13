@@ -29,7 +29,6 @@ RUN npm install --omit=dev && npm cache clean --force
 
 COPY --from=builder /app/apps/api/dist ./apps/api/dist
 COPY --from=builder /app/apps/web/dist ./apps/web/dist
-COPY apps/api/src/db/migrations ./apps/api/src/db/migrations
 
 EXPOSE 3000
 

@@ -1,16 +1,13 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
-import { Boxes, PackageCheck, ClipboardList, History, ArrowRightLeft, Plus, CheckCircle, AlertTriangle } from "lucide-react";
+import { Boxes, Plus } from "lucide-react";
 
 export function App() {
   const [tab, setTab] = useState<"inventory" | "projects" | "history">("inventory");
   const [selectedPart, setSelectedPart] = useState<any>(null);
   const [receiveModal, setReceiveModal] = useState<boolean>(false);
-  const [transferModal, setTransferModal] = useState<boolean>(false);
   const [receiveQty, setReceiveQty] = useState<number>(10);
   const [receiveBin, setReceiveBin] = useState<string>("");
-  const [transferQty, setTransferQty] = useState<number>(5);
-  const [transferDestBin, setTransferDestBin] = useState<string>("");
 
   const queryClient = useQueryClient();
 
